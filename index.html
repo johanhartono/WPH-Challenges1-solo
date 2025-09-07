@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <!-- css -->
+  <link rel="stylesheet" href="./css/index.css" />
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+  <!-- code here -->
+
+  <!---
+    <header>
+      <nav>
+        <div>
+          <a href="#" class="logo">Tech.</a>
+        </div>
+        <div>
+          <ul class="nav__links" id="nav-links">
+            <li><a href="#home">About</a></li>
+            <li><a href="#whatwedo">Service</a></li>
+            <li><a href="#ourwork">Our Work</a></li>
+            <li><a href="#team">Team</a></li>
+          </ul>
+        </div>
+        <div class="nav__menu__btn" id="menu-btn">
+          <button>Contact Us</button>
+        </div>
+      </nav>
+    </header>
+
+    <section id="home">
+    <div class="header__container">
+      <div class="header__content">
+        <h1 style="color: #ffffff; font-size: 40px;">Build with the Future.</h1>
+        <p style="color: #717680;padding-bottom: 8px;width: 595.22px;height:102px ;">
+          From building sleek websites and mobile apps to integrating AI
+          solutions, we help brands turn ideas into powerful digital
+          experiences that connect, engage, and scale.
+        </p>
+
+        <div class="header__btns">
+          <button class="btn">Let's Talk</button>
+        </div>
+      </div>
+      <div class="header__image">
+        <img style="width: 595.22px; height: 809px" src="./assets/images/hero-hand.png" alt="header" />
+      </div>
+    </div>
+    </section>
+  -->
+  <header class="header">
+    <nav class="navbar">
+      <h2 class="logo"><a href="#">Tech.</a></h2>
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" id="hamburger-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24">
+          <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </label>
+      <ul class="links">
+        <li><a href="#">About</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">Our Work</a></li>
+        <li><a href="#">Team</a></li>
+      </ul>
+      <div style="
+            text-align: center;
+            padding: 5px;
+            background-color: #421abc;
+            width: 150px;
+            height: 25px;
+            border-radius: 105px;
+          " class="buttons">
+        <a ref="#" class="contactus">Contact Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero-section">
+    <div class="hero">
+      <h2>Build with the Future.</h2>
+      <p>
+        From building sleek websites and mobile apps to integrating AI
+        solutions, we help brands turn ideas into powerful digital experiences
+        that connect, engage, and scale.
+      </p>
+      <div class="buttons">
+        <a style="
+              text-align: center;
+              background-color: #421abc;
+              border-radius: 105px;
+              width: 250px;
+            " href="#" class="join">Let's Talk</a>
+      </div>
+    </div>
+    <div class="img">
+      <img src="/assets/images/hero-hand.png" alt="hero image" />
+    </div>
+  </section>
+  <section id="whoweare" class="who-we-are">
+    <div>
+      <h1 style="text-align: center">Who We Are</h1>
+      <p style="text-align: center">
+        <span style="color: #717680">We're a group of tech students trained in</span>
+        <span>building real-world digital products.</span><span style="color: #717680">From coding to design, we
+        </span><span>craft modern solutions for modern problems.</span>
+      </p>
+    </div>
+  </section>
+
+  <section id="whatwedo" class="what-we-do">
+    <h1 style="text-align: center; padding-top: 100px">What we do</h1>
+    <p style="text-align: center; color: #717680; padding-top: 20px">
+      We offer simple tech solutions to help your ideas grow.
+    </p>
+    <div class="container">
+      <div class="card"
+        style="border-style: solid;border-color: #2a2b2d; border-width: 0.05px; border-radius: 12px;margin-right: 15px;">
+        <div class="img" style="display: flex; justify-content: center">
+          <img style="width: 48px; height: 48px" src="./assets/images/Website.png" />
+        </div>
+        <div class="text" style="display: flex; justify-content: center">
+          <h2 style="padding-top: 20px">Web Development</h2>
+        </div>
+        <div class="text" style="display: flex; justify-content: center">
+          <p style="color: #717680; padding-top: 10px">
+            Modern websites using HTML, CSS, JavaScript, and frameworks.
+          </p>
+        </div>
+      </div>
+      <div class="card"
+        style="border-style: solid;border-color: #2a2b2d; border-width: 0.05px; border-radius: 12px;margin-right: 15px;">
+        <div class="img" style="display: flex; justify-content: center">
+          <img style="width: 48px; height: 48px" src="./assets/images/Mobile.png" />
+        </div>
+        <div class="text" style="display: flex; justify-content: center">
+          <h2 style="padding-top: 20px">App Development</h2>
+        </div>
+        <div class="text" style="display: flex; justify-content: center">
+          <p style="color: #717680; padding-top: 10px">
+            Mobile and desktop apps tailored for your needs
+          </p>
+        </div>
+      </div>
+      <div class="card"
+        style="border-style: solid;border-color: #2a2b2d; border-width: 0.05px; border-radius: 12px;margin-right: 15px;">
+        <div class="img" style="display: flex; justify-content: center">
+          <img style="width: 48px; height: 48px" src="./assets/images/AI.png" />
+        </div>
+        <div class="text" style="display: flex; justify-content: center">
+          <h2 style="padding-top: 20px; display: flex; justify-content: center">
+            AI Integration
+          </h2>
+        </div>
+        <div class="text" style="display: flex; justify-content: center">
+          <p style="color: #717680; padding-top: 10px">
+            Smart solutions using AI-powered tools and automation.
+          </p>
+        </div>
+      </div>
+      <div class="card"
+        style="border-style: solid;border-color: #2a2b2d; border-width: 0.05px; border-radius: 12px;margin-right: 15px;">
+        <div class="img" style="display: flex; justify-content: center">
+          <img style="width: 48px; height: 48px" src="./assets/images/Paint.png" />
+        </div>
+        <div class="text" style="display: flex; justify-content: center">
+          <h2 style="padding-top: 20px; display: flex; justify-content: center">
+            UI/UX Design
+          </h2>
+        </div>
+        <div class="text" style="display: flex; justify-content: center">
+          <p style="color: #717680; padding-top: 10px">
+            Clean and functional designs for better user experience.
+          </p>
+        </div>
+      </div>
+      <div class="card"
+        style="border-style: solid;border-color: #2a2b2d; border-width: 0.05px; border-radius: 12px;margin-right: 15px;">
+        <div class="img" style="display: flex; justify-content: center">
+          <img style="width: 48px; height: 48px" src="./assets/images/Landing Page.png" />
+        </div>
+        <div class="text" style="display: flex; justify-content: center">
+          <h2 style="padding-top: 20px">Landing Page Design</h2>
+        </div>
+        <div class="text" style="display: flex; justify-content: center">
+          <p style="color: #717680; padding-top: 10px">
+            High-converting landing pages for your product or business.
+          </p>
+        </div>
+      </div>
+      <div class="card"
+        style="border-style: solid;border-color: #2a2b2d; border-width: 0.05px; border-radius: 12px;margin-right: 15px;">
+        <div class="img" style="display: flex; justify-content: center">
+          <img style="width: 48px; height: 48px" src="./assets/images/cms.png" />
+        </div>
+        <div class="text" style="display: flex; justify-content: center">
+          <h2 style="padding-top: 20px">CMS Integration</h2>
+        </div>
+        <div class="text" style="display: flex; justify-content: center">
+          <p style="color: #717680; padding-top: 10px">
+            Easy-to-manage websites with WordPress or Webflow.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ourwork" class="our-work">
+    <h1 style="text-align: center">Our Work</h1>
+    <p style="text-align: center; color: #717680">
+      See what we've built with passion and purpose
+    </p>
+    <div class="container">
+      <div class="card">
+        <div class="image">
+          <img style="width: 373px; height: 427px; border-radius: 10px" src="./assets/images/portfolio1.png" />
+        </div>
+        <div class="text">
+          <p>Portofolio 1</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="image">
+          <img style="width: 373px; height: 427px; border-radius: 10px" src="./assets/images/portfolio2.png" />
+        </div>
+        <div class="text">
+          <p>Portofolio 2</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="image">
+          <img style="width: 373px; height: 427px; border-radius: 10px" src="./assets/images/portfolio3.png" />
+        </div>
+        <div class="text">
+          <p>Portofolio 3</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" class="meat-the-teams">
+    <h1 style="text-align: center">Meet the Team</h1>
+    <p style="text-align: center; color: #717680">
+      A group of future-ready tech makers.
+    </p>
+    <div class="container">
+      <div class="card">
+        <div class="img">
+          <img style="width: 220px; height: 220px" src="./assets/images/jasperkim.png" />
+        </div>
+        <div style="text-align: center" class="text">
+          <h2>Jasper Kim</h2>
+        </div>
+        <div style="color: #717680; text-align: center" class="text">
+          <p>Project Manager</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="img">
+          <img style="width: 220px; height: 220px" src="./assets/images/alexjonathan.png" />
+        </div>
+        <div style="text-align: center" class="text">
+          <h2>Alex Jonathan</h2>
+        </div>
+        <div style="color: #717680; text-align: center" class="text">
+          <p>Full-stack Developer</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="img">
+          <img style="width: 220px; height: 220px" src="./assets/images/mariolopez.png" />
+        </div>
+        <div style="text-align: center" class="text">
+          <h2>Mario-Lopez</h2>
+        </div>
+        <div style="color: #717680; text-align: center" class="text">
+          <p>UI/UX Designer</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="img">
+          <img style="width: 220px; height: 220px" src="./assets/images/jasperkim1.png" />
+        </div>
+        <div style="text-align: center" class="text">
+          <h2>Jasper Kim</h2>
+        </div>
+        <div style="color: #717680; text-align: center" class="text">
+          <p>Data Scientist</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="collaborate" class="lets-collaborate">
+    <div>
+      <h1 style="text-align: center">Let's Collaborate</h1>
+      <p style="text-align: center">
+        <span style="color: #717680">Need a tech team? We're ready to help</span>
+      </p>
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <div class="form-container">
+        <form>
+          <label for="name" style="color: #ffffff">Name</label>
+          <input type="text" id="name" placeholder="Enter your name" name="name" required />
+
+          <label for="email" style="color: #ffffff">Email</label>
+          <input type="email" id="email" placeholder="Enter your email" name="email" required />
+
+          <label for="message" style="color: #ffffff">Message</label>
+          <input type="message" id="message" placeholder="Enter your message" name="message" required />
+
+          <input type="submit" value="Send" style="font-weight: 600" />
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Web Programming Hack. All rights reserved.</p>
+  </footer>
+</body>
+
+</html>

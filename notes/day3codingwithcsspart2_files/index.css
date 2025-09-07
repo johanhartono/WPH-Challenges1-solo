@@ -1,0 +1,179 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000000;
+  font-family: "Inter", sans-serif;
+  color: #ffffff;
+}
+nav {
+  top: 0;
+  width: 100%;
+  display: flex;
+  align-items: left;
+}
+
+.nav__header {
+  padding: 1rem;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--primary-color);
+}
+
+.nav__logo .logo {
+  font-size: 1.5rem;
+  color: var(--white);
+}
+
+.nav__menu__btn {
+  font-size: 1.5rem;
+  color: var(--white);
+  cursor: pointer;
+}
+
+.nav__links.open {
+  transform: translateY(100%);
+}
+
+.nav__links a {
+  font-weight: 600;
+  color: var(--white);
+  white-space: nowrap;
+}
+
+.nav__links a:hover {
+  color: var(--text-dark);
+}
+
+.nav__btns {
+  display: none;
+}
+
+img {
+  display: flex;
+  padding-left: 20px;
+}
+button {
+  background-color: #421abc;
+  color: #ffffff;
+  border: 1px;
+  border-radius: 10%;
+}
+section#collaborate {
+  display: flex;
+  justify-content: center;
+  align-self: center;
+}
+
+ul {
+  list-style: none;
+}
+
+.img-portfolio {
+  display: flex;
+  justify-content: center;
+}
+
+.img-eclipse {
+  display: flex;
+  justify-content: center;
+}
+
+section.our-work div.container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  padding: 50px;
+}
+
+section.what-we-do div.container {
+  display: flex;
+  margin-top: 30px;
+  padding: 50px;
+}
+section.our-work div.card .text {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+section.meat-the-teams div.container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  padding: 50px;
+}
+
+
+.text {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: left;
+  align-items: center;
+  margin-bottom: 30px;
+  padding: 50px;
+}
+
+.form-container {
+  width: 400px;
+  margin: 50px auto;
+  background-color: #000000;
+  padding: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-width: 592px;
+  font-height: 28px;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="message"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  background-color: #000000;
+}
+
+input[type="submit"] {
+  width: 100%;
+  padding: 10px;
+  background-color: #421abc;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: #421abc;
+}
+
+input[type="submit"]:active {
+  background-color: #421abc;
+}
+footer {
+  display: flex;
+  justify-content: center;
+  color: #717680;
+}

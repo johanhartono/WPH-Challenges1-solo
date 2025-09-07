@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000000;
+  font-family: "Inter",sans-serif;
+  color: #ffffff;
+}
+img {
+  display: flex;
+}
+button {
+  background-color: #421abc;
+  color: #ffffff;
+  border: 1px;
+  border-radius: 10%;
+}
+section#collaborate {
+  display: flex;
+  justify-content: center;
+  align-self: center;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+}
+
+ul {
+  list-style: none;
+}
+
+nav {
+  position: fixed;
+  isolation: isolate;
+  top: 0;
+  width: 100%;
+  z-index: 9;
+}
+
+.nav__header {
+  padding: 1rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--primary-color);
+}
+
+.img-portfolio {
+  display: flex;
+  justify-content: center;
+}
+
+.img-eclipse {
+  display: flex;
+  justify-content: center;
+}
+
+section.our-work div.container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  padding: 50px;
+}
+
+section.what-we-do div.container {
+  display: flex;
+  margin-top: 30px;
+  padding: 50px;
+}
+section.our-work div.card .text {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+section.meat-the-teams div.container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  padding: 50px;
+}
+
+.text {
+  display: flex;
+  justify-content: center;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.form{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: left;
+  align-items: center;
+  margin-top: 30px;
+  padding: 50px;
+}

@@ -1,0 +1,62 @@
+My own master plan
+Start Date: 19 July 2025
+Due Date  : 27 July 2025
+Duration  : 9 days
+
+1. Day 1
+get instructions challenge from WPH slack announcement
+select github repository for WPH_22 - Johan
+clone repository https://github.com/WPH-Bootcamp/challenge-1-HanshiaTech.git
+repository have 2 branches main and feeback
+I guess main is the original source and feedback is for me to upload my challenges, So I did not make any changes on main branch.
+
+Login into my figma account and open up then link given.
+Exploring UI Design: Interface,FronteEnd,Desktop,Mobile,Tablet
+Exploring Design System: Coloring,Typography,Measure(Radius,Spacing)
+
+My Understanding as sample
+    primary color: #421ABC
+    Base Color: #FFFFFF white #000000 Black
+    button color: #421ABC
+    button Radius: full
+    typography: Inter
+    Meet the Team Section
+    Title 1 Font color: #FDFDFD, Font weight: 700
+    Title 2 Font Color: #717680, Font weight: 400
+
+more details are on my own notes
+
+export required  resources such as images from Figma design
+copy all required images into project assets\images folder
+
+Status: Done
+
+2. Day 2
+understanding the website design structure
+sketchup the design.
+mapping required html tag, element and etc
+
+Start Coding with HTML
+
+Status: Done
+
+3. Day 3 
+mapping required CSS
+Start Coding with CSS
+
+Status: In progress
+
+4. Day 4
+Evaluate Design and Coding and Ensure the design meet the requirements
+
+Status: In progress
+
+5. Day 5
+Review and Complete the challenges.
+Status: In progress
+
+Summary and Barriers during the challenging
+- Still confuse how flexing works
+- nav menu overlapping
+- Struggling with layouting, stucked.
+- fixed navbar hero dan section what we do
